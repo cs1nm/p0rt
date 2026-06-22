@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyPoint — репетитор и онлайн-школа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="StudyPoint">
+      <span class="brand-mark">SP</span>
+      <span>StudyPoint</span>
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#courses">Курсы</a>
+      <a href="#teacher">Преподаватель</a>
+      <a href="#program">Программа</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#booking">Запись</a>
+    </nav>
+    <a class="header-action" href="#booking">Пробный урок</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Онлайн-занятия для школьников и взрослых</p>
+        <h1>Учеба становится понятной, когда есть система и живой преподаватель</h1>
+        <p>Подготовка к экзаменам, подтягивание школьной программы и разговорная практика в удобном онлайн-формате.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#booking">Записаться на урок</a>
+          <a class="button secondary" href="#program">Смотреть программу</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/online-lesson.png" alt="Онлайн-урок с преподавателем">
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Показатели обучения">
+      <article>
+        <strong>8 лет</strong>
+        <span>преподавания онлайн и офлайн</span>
+      </article>
+      <article>
+        <strong>92%</strong>
+        <span>учеников улучшают оценку за 2 месяца</span>
+      </article>
+      <article>
+        <strong>1:1</strong>
+        <span>индивидуальный план под цель ученика</span>
+      </article>
+    </section>
+
+    <section id="courses" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Курсы</p>
+        <h2>Выберите направление под вашу цель</h2>
+        <p>Можно заниматься индивидуально, в мини-группе или пройти интенсив перед экзаменом.</p>
+      </div>
+      <div class="course-grid">
+        <article>
+          <img src="assets/course-exam.png" alt="Подготовка к экзаменам">
+          <h3>Экзамены</h3>
+          <p>ОГЭ, ЕГЭ, вступительные тесты: теория, практика и разбор типичных ошибок.</p>
+        </article>
+        <article>
+          <img src="assets/course-school.png" alt="Школьная программа">
+          <h3>Школьная программа</h3>
+          <p>Закрываем пробелы, разбираем домашние задания и закрепляем темы на практике.</p>
+        </article>
+        <article>
+          <img src="assets/course-speaking.png" alt="Разговорная практика">
+          <h3>Разговорная практика</h3>
+          <p>Говорим больше, снимаем страх ошибок и расширяем активный словарь.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="teacher" class="teacher">
+      <div class="teacher-photo">
+        <img src="assets/teacher.png" alt="Преподаватель онлайн-школы">
+      </div>
+      <div>
+        <p class="eyebrow">Преподаватель</p>
+        <h2>Анна Соколова</h2>
+        <p>Методист и репетитор с опытом подготовки школьников и взрослых. На занятиях Анна объясняет коротко, проверяет понимание через практику и ведет ученика по понятному плану.</p>
+        <ul>
+          <li>Магистр педагогики</li>
+          <li>5400+ проведенных уроков</li>
+          <li>Индивидуальные материалы после занятия</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="program" class="program">
+      <div class="section-head">
+        <p class="eyebrow">Программа</p>
+        <h2>Как устроено обучение</h2>
+      </div>
+      <ol>
+        <li>
+          <span>01</span>
+          <strong>Диагностика</strong>
+          <p>Определяем уровень, цель, сроки и темы, которые мешают двигаться дальше.</p>
+        </li>
+        <li>
+          <span>02</span>
+          <strong>План</strong>
+          <p>Собираем маршрут занятий: теория, практика, домашние задания и контрольные точки.</p>
+        </li>
+        <li>
+          <span>03</span>
+          <strong>Уроки</strong>
+          <p>Разбираем темы на интерактивной доске, закрепляем заданиями и мини-тестами.</p>
+        </li>
+        <li>
+          <span>04</span>
+          <strong>Прогресс</strong>
+          <p>Отслеживаем результаты, корректируем темп и усиливаем слабые места.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="price-copy">
+        <p class="eyebrow">Тарифы</p>
+        <h2>Посчитайте формат занятий</h2>
+        <p>Выберите формат и количество уроков в месяц. Итог обновляется сразу.</p>
+      </div>
+
+      <form class="calculator" aria-label="Калькулятор стоимости занятий">
+        <label class="field">
+          <span>Формат</span>
+          <select id="format">
+            <option value="2200">Индивидуально</option>
+            <option value="1500">Пара</option>
+            <option value="950">Мини-группа</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Уроков в месяц: <strong id="lessonsValue">8</strong></span>
+          <input id="lessons" type="range" min="4" max="20" value="8" step="2">
+        </label>
+
+        <fieldset class="checks">
+          <legend>Дополнительно</legend>
+          <label><input type="checkbox" value="1200" data-extra checked> Домашние задания</label>
+          <label><input type="checkbox" value="1800" data-extra> Проверка эссе</label>
+          <label><input type="checkbox" value="2500" data-extra> Пробный экзамен</label>
+          <label><input type="checkbox" value="1600" data-extra> Отчет родителям</label>
+        </fieldset>
+
+        <div class="result" aria-live="polite">
+          <span>Стоимость в месяц</span>
+          <strong id="total">0 ₽</strong>
+          <small id="perLesson">0 ₽ за урок</small>
+        </div>
+      </form>
+    </section>
+
+    <section class="reviews">
+      <div class="section-head">
+        <p class="eyebrow">Отзывы</p>
+        <h2>Что говорят ученики</h2>
+      </div>
+      <div class="review-grid">
+        <article>
+          <p>«За три месяца закрыли темы, которые я не понимал весь год. На экзамене было спокойно, потому что формат заданий уже был знаком».</p>
+          <strong>Илья, 9 класс</strong>
+        </article>
+        <article>
+          <p>«Дочь перестала бояться отвечать у доски. Мне нравится, что после каждого урока есть короткий отчет и понятная домашка».</p>
+          <strong>Марина, мама ученицы</strong>
+        </article>
+        <article>
+          <p>«Нужен был разговорный английский для работы. Занятия практичные, без воды, с фразами из реальных ситуаций».</p>
+          <strong>Олег, взрослый студент</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="booking" class="booking">
+      <div>
+        <p class="eyebrow">Запись</p>
+        <h2>Запишитесь на пробный урок</h2>
+        <p>На первом занятии определим уровень, цель и комфортный график. После урока вы получите рекомендации по программе.</p>
+      </div>
+      <form class="booking-form">
+        <label>
+          <span>Имя</span>
+          <input type="text" placeholder="Как к вам обращаться">
+        </label>
+        <label>
+          <span>Контакт</span>
+          <input type="text" placeholder="Телефон или Telegram">
+        </label>
+        <label>
+          <span>Цель</span>
+          <select>
+            <option>Подготовка к экзамену</option>
+            <option>Подтянуть школьную программу</option>
+            <option>Разговорная практика</option>
+            <option>Нужна консультация</option>
+          </select>
+        </label>
+        <button class="button primary" type="button">Оставить заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <span>StudyPoint</span>
+    <span>Онлайн-уроки · любой город</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
